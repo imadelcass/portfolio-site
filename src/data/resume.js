@@ -82,6 +82,6 @@ export const contact = {
 
 export const stats = [
   { id: 'years', value: '3+' },
-  { id: 'apps', value: '5' },
-  { id: 'projects', value: '10' }
+  { id: 'apps', value: '8' },
+  { id: 'projects', value: '14' }
 ]

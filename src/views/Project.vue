@@ -20,6 +20,7 @@
 
         <div class="mt-8 flex flex-wrap items-start gap-6">
           <img
+            v-if="project.logo"
             :src="project.logo"
             :alt="`${project.name} logo`"
             class="h-16 w-16 shrink-0 rounded-xl bg-white/95 object-contain p-2"

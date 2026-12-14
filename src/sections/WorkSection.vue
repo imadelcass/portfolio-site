@@ -62,20 +62,22 @@ const { t } = useI18n()
 const route = useRoute()
 const router = useRouter()
 
-const tabs = ['all', 'mobile', 'web']
+const tabs = ['web', 'mobile', 'all']
 
 // The filter lives in the URL so a filtered view can be linked to and shared.
-const filter = computed(() => (tabs.includes(route.query.tab) ? route.query.tab : 'all'))
+const filter = computed(() => (tabs.includes(route.query.tab) ? route.query.tab : 'web'))
 
+// "All" also lists web projects first.
+const byType = (type) => projects.filter((p) => p.type === type)
 const visible = computed(() =>
-  filter.value === 'all' ? projects : projects.filter((p) => p.type === filter.value)
+  filter.value === 'all' ? [...byType('web'), ...byType('mobile')] : byType(filter.value)
 )
 
 const setFilter = (tab) => {
   router.replace({
     name: 'home',
     params: { lang: route.params.lang },
-    query: tab === 'all' ? {} : { tab },
+    query: tab === 'web' ? {} : { tab },
     hash: '#work'
   })
 }

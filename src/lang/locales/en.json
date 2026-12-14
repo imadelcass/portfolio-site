@@ -182,10 +182,30 @@
       "desc": "Business application for agricultural tracking: field data, complex queries and report exports.",
       "body": "Agriwise is a web management application for the agricultural sector. I developed the backend in Laravel — MVC architecture, business rules and documented REST APIs for third-party integration — along with the design and optimisation of the MySQL database: relational tables, migrations, complex queries and operational report exports."
     },
-    "azora-shop": {
-      "tagline": "Nuxt.js e-commerce platform",
-      "desc": "A modern e-commerce platform built for a smooth, multilingual and responsive shopping experience.",
-      "body": "Azora Shop is an e-commerce platform built with Nuxt.js. It handles the product catalogue, category navigation and cart, with centralised state through Pinia and a multilingual interface via i18n. The presentation layer uses PrimeVue and Tailwind CSS for a consistent, responsive interface."
+    "azora-style": {
+      "tagline": "Women's clothing online store",
+      "desc": "French and Arabic online store with colour selection, quantity offers and cash on delivery.",
+      "body": "Azora Style is a women's clothing online store for Morocco, in French and Arabic. It has a catalogue by category, product pages with colour selection and quantity offers, a cart, cash on delivery and WhatsApp contact. The site is built with Astro."
+    },
+    "delivrly": {
+      "tagline": "Driver and order management",
+      "desc": "Live map, one-click dispatch, cash-on-delivery tracking per driver and an online store for customers.",
+      "body": "Delivrly helps a delivery business manage drivers and orders: live map, one-click dispatch, tracking of the cash collected by each driver and an online store for customers. A demo is online."
+    },
+    "statementtoexcel": {
+      "tagline": "PDF bank statements to Excel",
+      "desc": "Converts a bank statement PDF to Excel or CSV and checks each file against the statement balances.",
+      "body": "StatementToExcel converts a PDF bank statement into an Excel or CSV file, then checks the result against the balances printed on the statement. A free preview is available."
+    },
+    "dual-subtitles": {
+      "tagline": "Chrome extension",
+      "desc": "Shows two subtitle languages at once on YouTube and Netflix.",
+      "body": "Dual Subtitles is a Chrome extension that shows two subtitle languages at once on YouTube and Netflix. Clicking a word translates it."
+    },
+    "card-games": {
+      "tagline": "Offline card games",
+      "desc": "Three offline card games published on Google Play: Conquian, Rummy 500 and European Rummy.",
+      "body": "Conquian, Rummy 500 and European Rummy: three card games built with React Native, playable offline against the computer and published on Google Play."
     }
   }
 }

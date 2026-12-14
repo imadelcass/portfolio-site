@@ -5,19 +5,22 @@
 import elevateGuru from '@/assets/img/elevateGuru.webp'
 import agriwise from '@/assets/img/agriwise.webp'
 import maahid from '@/assets/img/maahid.webp'
-import azorashop from '@/assets/img/azorashop.webp'
 import eg1 from '@/assets/img/eg1.svg'
 import eg2 from '@/assets/img/eg2.svg'
 import eg3 from '@/assets/img/eg3.svg'
-import az1 from '@/assets/img/az1.webp'
-import az2 from '@/assets/img/az2.webp'
-import az3 from '@/assets/img/az3.webp'
-import az4 from '@/assets/img/az4.webp'
+import azora1 from '@/assets/img/azora-1.webp'
+import azora2 from '@/assets/img/azora-2.webp'
+import azora3 from '@/assets/img/azora-3.webp'
+import azora4 from '@/assets/img/azora-4.webp'
 import m1 from '@/assets/img/m1.webp'
 import m2 from '@/assets/img/m2.webp'
 import m3 from '@/assets/img/m3.webp'
 import m4 from '@/assets/img/m4.webp'
 import m5 from '@/assets/img/m5.webp'
+import delivrly1 from '@/assets/img/delivrly-1.webp'
+import statement1 from '@/assets/img/statementtoexcel-1.webp'
+import dualsubs1 from '@/assets/img/dualsubs-1.webp'
+import cardgames1 from '@/assets/img/cardgames-1.webp'
 
 // --- mobile ---
 import bimma from '@/assets/img/bimma.webp'
@@ -135,7 +138,73 @@ export const projects = [
     shotOrientation: 'portrait'
   },
 
+  {
+    id: 'card-games',
+    slug: 'card-games',
+    type: 'mobile',
+    name: 'Conquian · Rummy 500 · Rummy',
+    tagline: 'projects-info.card-games.tagline',
+    desc: 'projects-info.card-games.desc',
+    body: 'projects-info.card-games.body',
+    stack: ['React Native', 'Expo', 'Android', 'Game AI'],
+    url: 'https://play.google.com/store/apps/developer?id=Imad+el+cass',
+    store: 'play',
+    imgs: [cardgames1],
+    shotOrientation: 'landscape'
+  },
+
   // ---------- Web ----------
+  {
+    id: 'azora-style',
+    slug: 'azora-style',
+    type: 'web',
+    name: 'Azora Style',
+    tagline: 'projects-info.azora-style.tagline',
+    desc: 'projects-info.azora-style.desc',
+    body: 'projects-info.azora-style.body',
+    stack: ['Astro', 'E-commerce', 'FR / AR', 'SEO', 'WhatsApp'],
+    url: 'https://azorastyle.shop/',
+    imgs: [azora1, azora2, azora3, azora4],
+    featured: true
+  },
+  {
+    id: 'delivrly',
+    slug: 'delivrly',
+    type: 'web',
+    name: 'Delivrly',
+    tagline: 'projects-info.delivrly.tagline',
+    desc: 'projects-info.delivrly.desc',
+    body: 'projects-info.delivrly.body',
+    stack: ['Laravel', 'Vue.js', 'React Native', 'Maps'],
+    url: 'https://delivrly.netlify.app',
+    imgs: [delivrly1],
+    featured: true
+  },
+  {
+    id: 'statementtoexcel',
+    slug: 'statementtoexcel',
+    type: 'web',
+    name: 'StatementToExcel',
+    tagline: 'projects-info.statementtoexcel.tagline',
+    desc: 'projects-info.statementtoexcel.desc',
+    body: 'projects-info.statementtoexcel.body',
+    stack: ['Python', 'Astro', 'PDF', 'SaaS'],
+    url: 'https://statementtoexcelconverter.com',
+    imgs: [statement1],
+    featured: true
+  },
+  {
+    id: 'dual-subtitles',
+    slug: 'dual-subtitles',
+    type: 'web',
+    name: 'Dual Subtitles',
+    tagline: 'projects-info.dual-subtitles.tagline',
+    desc: 'projects-info.dual-subtitles.desc',
+    body: 'projects-info.dual-subtitles.body',
+    stack: ['Extension Chrome', 'JavaScript', 'YouTube', 'Netflix'],
+    url: 'https://getdualsubs.com',
+    imgs: [dualsubs1]
+  },
   {
     id: 'elevateguru',
     slug: 'elevateguru',
@@ -145,7 +214,6 @@ export const projects = [
     desc: 'projects-info.elevateguru.desc',
     body: 'projects-info.elevateguru.body',
     stack: ['Laravel', 'Vue.js', 'CakePHP', 'MySQL', 'Docker', 'WebSockets', 'Puppeteer'],
-    url: 'https://www.elevateguru.com/en',
     logo: elevateGuru,
     imgs: [eg1, eg2, eg3],
     featured: true
@@ -159,7 +227,6 @@ export const projects = [
     desc: 'projects-info.ma3ahid.desc',
     body: 'projects-info.ma3ahid.body',
     stack: ['Laravel', 'Vue.js', 'MySQL', 'REST API'],
-    url: 'https://ma3ahid.ma/',
     logo: maahid,
     imgs: [m1, m2, m3, m4, m5],
     featured: true
@@ -176,19 +243,6 @@ export const projects = [
     url: 'https://agriwise.ma',
     logo: agriwise,
     imgs: []
-  },
-  {
-    id: 'azora-shop',
-    slug: 'azora-shop',
-    type: 'web',
-    name: 'Azora Shop',
-    tagline: 'projects-info.azora-shop.tagline',
-    desc: 'projects-info.azora-shop.desc',
-    body: 'projects-info.azora-shop.body',
-    stack: ['Vue.js', 'Nuxt.js', 'Pinia', 'PrimeVue', 'Tailwind CSS', 'i18n'],
-    url: 'https://azorashop.netlify.app/',
-    logo: azorashop,
-    imgs: [az1, az2, az3, az4]
   }
 ]
 

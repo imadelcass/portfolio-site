@@ -48,7 +48,7 @@
     <div class="flex flex-1 flex-col p-6">
       <div class="flex items-start gap-3">
         <img
-          v-if="project.store === 'play'"
+          v-if="project.store === 'play' && project.logo"
           :src="project.logo"
           :alt="`${project.name} icon`"
           loading="lazy"

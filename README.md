@@ -82,7 +82,6 @@ real device emulation.
 
 - Contact form posts to Formspree `https://formspree.io/f/mvonjwag`.
 - Google Analytics id `G-0TJZKY5TNF` (`main.js`).
-- Tawk.to chat widget (`composables/useTawkTo.js`).
 - `public/_redirects` — SPA fallback for Netlify.
 - `.github/workflows` deploys on push to `dev` via SSH to a VPS.
 - `/portfolio`, `/resume` and `/contact` redirect to the matching section so old

@@ -182,10 +182,30 @@
       "desc": "Application métier de suivi agricole : données de terrain, requêtes complexes et exports de rapports.",
       "body": "Agriwise est une application web de gestion destinée au secteur agricole. J’y ai développé la partie backend en Laravel — architecture MVC, règles métier et APIs REST documentées pour l’intégration tierce — ainsi que la conception et l’optimisation de la base MySQL : tables relationnelles, migrations, requêtes complexes et exports de rapports d’exploitation."
     },
-    "azora-shop": {
-      "tagline": "Plateforme e-commerce Nuxt.js",
-      "desc": "Plateforme e-commerce moderne conçue pour une expérience d’achat fluide, multilingue et responsive.",
-      "body": "Azora Shop est une plateforme e-commerce construite avec Nuxt.js. L’application gère le catalogue produits, la navigation par catégories et le panier, avec une gestion d’état centralisée via Pinia et une interface multilingue via i18n. Le rendu s’appuie sur PrimeVue et Tailwind CSS pour une interface cohérente et responsive."
+    "azora-style": {
+      "tagline": "Boutique en ligne de vêtements femme",
+      "desc": "Boutique en ligne en français et en arabe, avec choix des couleurs, offres par quantité et paiement à la livraison.",
+      "body": "Azora Style est une boutique en ligne de vêtements femme pour le Maroc, en français et en arabe. Elle propose un catalogue par catégories, des fiches produits avec choix des couleurs et offres par quantité, un panier, le paiement à la livraison et un contact WhatsApp. Le site est construit avec Astro."
+    },
+    "delivrly": {
+      "tagline": "Gestion de livreurs et de commandes",
+      "desc": "Carte en temps réel, attribution en un clic, encaissement à la livraison par livreur et boutique en ligne pour les clients.",
+      "body": "Delivrly aide une entreprise de livraison à gérer ses livreurs et ses commandes : carte en temps réel, attribution des commandes en un clic, suivi de l'argent encaissé par chaque livreur et boutique en ligne pour les clients. Une démo est en ligne."
+    },
+    "statementtoexcel": {
+      "tagline": "Relevés bancaires PDF vers Excel",
+      "desc": "Convertit un relevé bancaire PDF en Excel ou CSV et vérifie chaque fichier avec les soldes du relevé.",
+      "body": "StatementToExcel convertit un relevé bancaire PDF en fichier Excel ou CSV, puis vérifie le résultat avec les soldes indiqués sur le relevé. Un aperçu gratuit est disponible."
+    },
+    "dual-subtitles": {
+      "tagline": "Extension Chrome",
+      "desc": "Affiche deux langues de sous-titres en même temps sur YouTube et Netflix.",
+      "body": "Dual Subtitles est une extension Chrome qui affiche deux langues de sous-titres en même temps sur YouTube et Netflix. Un clic sur un mot le traduit."
+    },
+    "card-games": {
+      "tagline": "Jeux de cartes hors ligne",
+      "desc": "Trois jeux de cartes hors ligne publiés sur Google Play : Conquian, Rummy 500 et Rummy européen.",
+      "body": "Conquian, Rummy 500 et Rummy européen : trois jeux de cartes développés avec React Native, jouables hors ligne contre l'ordinateur et publiés sur Google Play."
     }
   }
 }

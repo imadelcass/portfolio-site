@@ -34,7 +34,6 @@ import { useI18n } from 'vue-i18n'
 import TheNav from './components/TheNav.vue'
 import TheFooter from './components/TheFooter.vue'
 import { useModeStore } from '@/stores/modeStore'
-import { useTawkTo } from '@/composables/useTawkTo'
 
 const { t } = useI18n()
 const mode = useModeStore()
@@ -42,5 +41,4 @@ const mode = useModeStore()
 // index.html sets the class pre-paint; this keeps the store and the DOM in step.
 onMounted(() => mode.apply())
 
-useTawkTo()
 </script>
